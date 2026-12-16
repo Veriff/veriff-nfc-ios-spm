@@ -20,8 +20,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "VeriffNFC",
-      url: "https://cdn.veriff.me/ios/com/veriff/veriffnfcsdk/14.0.0/veriffnfcsdk-14.0.0.zip",
-      checksum: "345910c15cc1f3c1f205ff1c12a56e3939d33e3e58164ddba2bebc08d4fd84db"
+      url: "https://cdn.veriff.me/ios/com/veriff/veriffnfcsdk/14.1.0/veriffnfcsdk-14.1.0.zip",
+      checksum: "d49b87483afc38ec97e6a634ea0efd5a3b664388fbe8fc5cc64f860dae241248"
     ),
     .target(
       name: "VeriffNFCTarget",
